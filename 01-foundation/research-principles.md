@@ -20,13 +20,17 @@ Confidence must grow as evidence improves.
 
 State uncertainty explicitly rather than filling gaps with assumptions.
 
-## 4. Customer Before Product
+## 4. Customer/Stakeholder Before Product
 
-Understand the people and organizations affected before defining what should be built.
+Understand the people and organizations affected by a problem before defining what should be built.
+
+The affected party, user, buyer, payer, and beneficiary may be different people and should not be conflated.
 
 ## 5. Economic Pain Matters
 
 A problem becomes commercially meaningful when it creates a consequence that matters economically or operationally.
+
+For public-interest opportunities, the relevant value exchange may involve budgets, procurement, institutional incentives, or measurable social outcomes rather than a simple retail payment.
 
 ## 6. Existing Workarounds Matter
 
@@ -66,9 +70,11 @@ Actively search for disconfirming evidence.
 
 Nigerian economics, infrastructure, regulation, trust, purchasing behavior, informal systems, geography, power availability, connectivity, and social structures can change whether an opportunity works.
 
-## 13. Field Evidence Has Priority
+## 13. Field Evidence Has Priority — With Context
 
-Direct interaction with people, workflows, businesses, and environments should carry greater decision weight than assumptions derived from distance.
+Direct field evidence is especially valuable for understanding real workflows, behavior, constraints, and language.
+
+However, field evidence can be narrow, biased, or unrepresentative. Its weight should depend on the claim being tested, the quality of the observation, and whether the finding is corroborated.
 
 ## 14. Small Experiments Before Large Commitments
 

@@ -2,6 +2,12 @@
 
 NOR uses a staged process to move from a problem hypothesis toward an explicit decision.
 
+## How to Use the Protocol
+
+The stages are a **control model, not a rigid waterfall**.
+
+Investigation is iterative. A later finding can invalidate an earlier assumption and send the work back to a previous stage. Every stage should reduce a meaningful uncertainty.
+
 ## Stage 1 — Problem Discovery
 
 Identify a recurring problem or suspected pain point.
@@ -15,7 +21,8 @@ Questions:
 
 Output:
 
-- preliminary problem hypothesis
+- preliminary problem candidate
+- initial uncertainty list
 
 ## Stage 2 — Initial Research
 
@@ -92,7 +99,7 @@ Output:
 
 ## Stage 6 — Economic Analysis
 
-Determine whether the problem has meaningful economic consequences.
+Estimate whether the problem has meaningful economic consequences.
 
 Investigate:
 
@@ -111,6 +118,8 @@ Output:
 - economic hypothesis
 - quantified assumptions
 - uncertainty ranges
+
+Economic conclusions are provisional until tested against stronger evidence, including field evidence where appropriate.
 
 ## Stage 7 — Technology Assessment
 
