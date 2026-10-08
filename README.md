@@ -17,7 +17,7 @@ NOR is intentionally problem-first. The objective is not to collect startup idea
 ## Research Philosophy
 
 - Problem before technology.
-- Customer before product.
+- Customer/stakeholder before product.
 - Evidence before confidence.
 - Economics before scale.
 - Field evidence before assumption.
@@ -27,9 +27,11 @@ NOR is intentionally problem-first. The objective is not to collect startup idea
 - AI must earn its place.
 - Small experiments precede large commitments.
 
-## Evidence Hierarchy
+## Evidence Maturity
 
-Evidence gains strength as the investigation moves from assumption toward demonstrated reality:
+NOR uses an **evidence-maturity ladder**, not a rigid claim that one evidence type is always better than another.
+
+Evidence can mature through stages such as:
 
 1. Hypothesis
 2. Secondary research
@@ -41,11 +43,15 @@ Evidence gains strength as the investigation moves from assumption toward demons
 8. Paid pilot
 9. Repeatable economic value
 
+Different evidence types answer different questions. A strong secondary source may be more appropriate for prevalence, while direct observation may be more appropriate for workflow behavior.
+
 **AI-generated claims are never treated as primary evidence.**
 
 ## Investigation Lifecycle
 
 **Problem Discovery → Initial Research → Evidence Verification → Current-State Analysis → Existing-Solution Analysis → Economic Analysis → Technology Assessment → Field Investigation → Experiment → Decision**
+
+This is a control model, not a rigid waterfall. Findings from later stages may send an investigation back to an earlier stage. Economic estimates, for example, may need to be revised after field evidence.
 
 Decision outcomes:
 
@@ -89,7 +95,9 @@ nigeria-opportunity-research/
 │   └── research-protocol.md
 │
 ├── 02-research/
-│   └── README.md
+│   ├── README.md
+│   ├── problem-register.md
+│   └── problem-candidate-template.md
 │
 ├── 03-evidence/
 │   ├── README.md
@@ -117,6 +125,7 @@ nigeria-opportunity-research/
 ## Naming Convention
 
 - Project: NOR
+- Problem candidate: NOR-P001
 - Opportunity: NOR-O001
 - Research artifact: NOR-R001
 - Decision: NOR-D001
